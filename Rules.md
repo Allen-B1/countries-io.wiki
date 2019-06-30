@@ -13,15 +13,24 @@ There are 3 types of owned tiles:
  3. Rural - everything else
 
 ### Special Tiles / Abilities
-| Tile/Ability | Key             | Costs (soldiers)...       | Requires (scientists)... | Trains...               | Notes                                                                                      |
-|--------------|-----------------|---------------------------|--------------------------|-------------------------|--------------------------------------------------------------------------------------------|
-| Capitals     | N/A<sup>1</sup> | N/A                       | N/A                      | +1 soldier / 1 turn     |                                                                                            |
-| Cities       | `[1]`           | 30                        | 0                        | +1 soldier / 2 turns    |                                                                                            |
-| Schools      | `[2]`           | 15                        | 0                        | +1 scientists / 2 turns | Max 3 schools.                                                                             |
-| Collection   | `[3]`           | 0                         | 200                      | Nothing                 | Collects all reachable soldiers in a 5x5 square. Not a tile.                               |
-| Walls        | `[4]`           | 0                         | 15                       | Nothing                 | Immovable. Strength of the wall ≈ (turn #) * 5                                             |
-| Launchers    | `[5]`           | 500/launcher; 100/missile | 500                      | Nothing                 | Allows you to send missiles that kill 30 people in every tile in a 5x5 square.<sup>2</sup> |
-| Portals      | `[6]`           | 500                       | 1000                     | Nothing                 | Allows you to send soldiers to another portal.<sup>2</sup>                                 |
+| Tile/Ability | Key             | Costs (soldiers)...       | Requires (scientists)... | Notes                                                                                                                  |
+|--------------|-----------------|---------------------------|--------------------------|------------------------------------------------------------------------------------------------------------------------|
+| Capitals     | N/A<sup>1</sup> | N/A                       | N/A                      |                                                                                                                        |
+| Cities       | `[1]`           | 30                        | 0                        | Must be at least 5 tiles away from other cities.                                                                       |
+| Schools      | `[2]`           | 15                        | 0                        | Max 3 schools. Must be located in the suburbs.                                                                         |
+| Collection   | `[3]`           | 0                         | 200                      | Collects all reachable soldiers in a 5x5 square. Not a tile.                                                           |
+| Walls        | `[4]`           | 0                         | 15                       | Immovable. Strength of the wall ≈ (turn #) * 5                                                                         |
+| Launchers    | `[5]`           | 500/launcher; 100/missile | 500                      | Allows you to send missiles that kill 30 people in every tile in a 5x5 square<sup>2</sup>. Must be located in suburbs. |
+| Portals      | `[6]`           | 500                       | 1000                     | Allows you to send soldiers to another portal<sup>2</sup>. Must be located in suburbs.                                 |
 
 <sup>1</sup>The capital you start off with is the only one you'll have.  
 <sup>2</sup>To launch a missile or send soldiers through a portal, click on the original launcher/portal, hold down `[Shift]`, and click on the destination tile.
+
+### People Generation
+| Tile       | Trains...              |
+|------------|------------------------|
+| Capital    | +1 soldier / 1 turn    |
+| City       | +1 soldier / 2 turns   |
+| School     | +1 scientist / 2 turns |
+| Suburb     | +1 soldier / 20 turns  |
+| Rural Tile | +1 soldier / 50 turns  |
