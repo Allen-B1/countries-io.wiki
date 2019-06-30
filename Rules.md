@@ -1,0 +1,27 @@
+The *world* consists of a grid of tiles. Countries control portions of the world (territory). Your goal is to ensure that your country is the only country that controls any territory.
+
+There are two types of people in the world: *soldiers* and *scientists*. Only one type of person can be on a tile at a time (i.e. scientists and soldiers can't be on the same tile). Soldiers are the primary fighting force. Scientists can be used to unlock technologies like teleportation, missiles, and walls. The number on a tile = number of people on that tile. white = soldiers, dark shade of your color = scientists.
+
+`[WASD]`: Move around your soldiers.
+
+To conquer, move soldiers from one of your tiles to one of your opponent's tiles. If you have more soldiers than they do on that tile, you get the tile.
+
+## Types of Tiles
+There are 3 types of owned tiles:
+ 1. Urban tiles - cities & capitals
+ 2. Suburbs - area around cities & capitals. If you conquer a city or capital, you also conquer its suburbs.
+ 3. Rural - everything else
+
+### Special Tiles / Abilities
+| Tile/Ability | Key             | Costs (soldiers)...       | Requires (scientists)... | Trains...               | Notes                                                                                      |
+|--------------|-----------------|---------------------------|--------------------------|-------------------------|--------------------------------------------------------------------------------------------|
+| Capitals     | N/A<sup>1</sup> | N/A                       | N/A                      | +1 soldier / 1 turn     |                                                                                            |
+| Cities       | `[1]`           | 30                        | 0                        | +1 soldier / 2 turns    |                                                                                            |
+| Schools      | `[2]`           | 15                        | 0                        | +1 scientists / 2 turns | Max 3 schools.                                                                             |
+| Collection   | `[3]`           | 0                         | 200                      | Nothing                 | Collects all reachable soldiers in a 5x5 square. Not a tile.                               |
+| Walls        | `[4]`           | 0                         | 15                       | Nothing                 | Immovable. Strength of the wall ≈ (turn #) * 5                                             |
+| Launchers    | `[5]`           | 500/launcher; 100/missile | 500                      | Nothing                 | Allows you to send missiles that kill 30 people in every tile in a 5x5 square.<sup>2</sup> |
+| Portals      | `[6]`           | 500                       | 1000                     | Nothing                 | Allows you to send soldiers to another portal.<sup>2</sup>                                 |
+
+<sup>1</sup>The capital you start off with is the only one you'll have.  
+<sup>2</sup>To launch a missile or send soldiers through a portal, click on the original launcher/portal, hold down `[Shift]`, and click on the destination tile.
