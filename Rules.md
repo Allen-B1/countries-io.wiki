@@ -34,3 +34,9 @@ There are 3 types of owned tiles:
 | School     | +1 scientist / 2 turns |
 | Suburb     | +1 soldier / 20 turns  |
 | Rural Tile | +1 soldier / 50 turns  |
+
+## Losing your capital
+When you lose your capital:
+
+1. Cities and schools don't train any new people
+2. You lose the ability to create new cities, schools, launchers, and portals
