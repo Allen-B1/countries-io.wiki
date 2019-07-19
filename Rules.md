@@ -22,7 +22,7 @@ There are 3 types of owned tiles:
 | Schools      | `[2]`           | 15                        | 0                        | Max 3 schools. Must be located in the suburbs.                                                                         |
 | Collection   | `[3]`           | 0                         | 200                      | Collects all reachable soldiers in a 5x5 square. Not a tile.                                                           |
 | Walls        | `[4]`           | 0                         | 15                       | Immovable. Strength of the wall ≈ (turn #) * 5                                                                         |
-| Launchers    | `[5]`           | 500/launcher; 100/missile | 500                      | Allows you to send missiles that kill 30 people in every tile in a 3x3 square<sup>2</sup>. Must be located in suburbs. |
+| Launchers    | `[5]`           | 500                       | 500                      | Allows you to send missiles that kill x/4 where x is the # of soldiers used to launch people in every tile in a 3x3 square<sup>2</sup>. Must be located in suburbs. |
 | Portals      | `[6]`           | 500                       | 1000                     | Allows you to send soldiers to another portal<sup>2</sup>. Must be located in suburbs.                                 |
 
 <sup>1</sup>The capital you start off with is the only one you'll have.  
