@@ -42,3 +42,5 @@ When you lose your capital:
 
 1. Cities and schools don't train any new people
 2. You lose the ability to create new cities, schools, launchers, and portals
+
+When you lose your capital, you're basically dead, so you might want to surrender by pressing `[Esc]`
